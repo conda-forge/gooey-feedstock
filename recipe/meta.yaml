@@ -1,13 +1,13 @@
 {% set name = "gooey" %}
-{% set version = "1.0.8.2" %}
+{% set version = "1.0.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e0f53ad6a4aa86962288af8d6c0165ccad74cb514ed24248d0df097efbfce1d8
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 473ebbcd2dd7902ffe19e2aa9359082b7e521fc78d92b2162e36b08bfb7da487
 
 build:
   noarch: python
@@ -18,13 +18,13 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
-    - setuptools
+    - setuptools >=62.0
+    - setuptools-git-versioning >=2.0
 
   run:
     - python >={{ python_min }}
     - pillow >=4.3.0
     - psutil >=5.4.2
-    - colored >=1.3.93,<2
     - pygtrie >=2.3.3
     - wxpython >=4.1.0
 
