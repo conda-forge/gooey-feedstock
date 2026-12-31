@@ -18,13 +18,13 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
-    - setuptools
+    - setuptools >=62.0
+    - setuptools-git-versioning >=2.0
 
   run:
     - python >={{ python_min }}
     - pillow >=4.3.0
     - psutil >=5.4.2
-    - colored >=1.3.93,<2
     - pygtrie >=2.3.3
     - wxpython >=4.1.0
 
